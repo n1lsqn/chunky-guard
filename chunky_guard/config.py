@@ -34,8 +34,8 @@ class RuntimeConfig:
     world_path: str = "/srv/minecraft/data/world_modded"
     chunky_tasks_dir: str = "/srv/minecraft/data/config/chunky/tasks"
     latest_log_path: str = "/srv/minecraft/data/logs/latest.log"
-    state_file: str = "/var/lib/geko-chunky-guard/state.json"
-    lock_file: str = "/var/lib/geko-chunky-guard/guard.lock"
+    state_file: str = "/var/lib/chunky-guard/state.json"
+    lock_file: str = "/var/lib/chunky-guard/guard.lock"
     server_flavor: str = "auto"  # "auto" | "arclight" | "forge" | "neoforge" | "fabric" | "paper"
     target_worlds: list[str] = field(default_factory=lambda: ["*"])
     cpu_sample_fallback_seconds: float = 0.25

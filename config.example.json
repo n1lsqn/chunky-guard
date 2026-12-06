@@ -15,8 +15,8 @@
     "world_path": "/srv/minecraft/data/world",
     "chunky_tasks_dir": "/srv/minecraft/data/config/chunky/tasks",
     "latest_log_path": "/srv/minecraft/data/logs/latest.log",
-    "state_file": "/var/lib/geko-chunky-guard/state.json",
-    "lock_file": "/var/lib/geko-chunky-guard/guard.lock",
+    "state_file": "/var/lib/chunky-guard/state.json",
+    "lock_file": "/var/lib/chunky-guard/guard.lock",
     "server_flavor": "auto",
     "target_worlds": ["*"],
     "cpu_sample_fallback_seconds": 0.25

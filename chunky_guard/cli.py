@@ -32,7 +32,7 @@ def _setup_logging(level_name: str) -> None:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="geko-chunky",
+        prog="chunky-guard",
         description="Load-aware Chunky pre-generation controller for Minecraft.",
     )
     parser.add_argument(

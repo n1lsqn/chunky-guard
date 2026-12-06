@@ -1,5 +1,8 @@
 # Chunky Guard
 
+[![CI](https://github.com/n1lsqn/chunky-guard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/n1lsqn/chunky-guard/actions/workflows/ci.yml?query=branch%3Amain)
+[![Minecraft 実機検証 1.20.1](https://img.shields.io/badge/Minecraft_tested-1.20.1-5e9c3b)](#9-対応環境と既知の制約)
+
 Minecraft サーバーの [Chunky](https://github.com/pop4959/Chunky) によるチャンク事前生成を、ホストマシン（Proxmox VE）および Minecraft コンテナ・サーバー内部の負荷状況に応じて自動的に一時停止（`chunky pause`）・再開（`chunky continue`）するシステムです。
 
 ---

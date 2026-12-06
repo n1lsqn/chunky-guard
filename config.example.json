@@ -1,0 +1,53 @@
+{
+  "rcon": {
+    "mode": "tcp",
+    "host": "127.0.0.1",
+    "port": 25576,
+    "timeout_seconds": 5.0,
+    "password_env_file": "/etc/chunky-guard/rcon.env",
+    "password_env_key": "RCON_PASSWORD",
+    "password_env_var": "RCON_PASSWORD",
+    "cli_command": ["mcrcon"]
+  },
+  "runtime": {
+    "mode": "docker",
+    "container_name": "minecraft",
+    "world_path": "/srv/minecraft/data/world",
+    "chunky_tasks_dir": "/srv/minecraft/data/config/chunky/tasks",
+    "latest_log_path": "/srv/minecraft/data/logs/latest.log",
+    "state_file": "/var/lib/geko-chunky-guard/state.json",
+    "lock_file": "/var/lib/geko-chunky-guard/guard.lock",
+    "server_flavor": "auto",
+    "target_worlds": ["*"],
+    "cpu_sample_fallback_seconds": 0.25
+  },
+  "thresholds": {
+    "cpu_resume_max": 50.0,
+    "cpu_stop_min": 80.0,
+    "mem_resume_max": 70.0,
+    "mem_stop_min": 85.0,
+    "tps_resume_min": 19.8,
+    "tps_stop_below": 19.0,
+    "mspt_resume_max": 25.0,
+    "mspt_stop_min": 45.0,
+    "iowait_resume_max": 5.0,
+    "iowait_stop_min": 15.0,
+    "storage_free_resume_min": 20.0,
+    "storage_free_stop_max": 10.0
+  },
+  "control": {
+    "enabled": true,
+    "dry_run": false,
+    "check_interval_seconds": 30,
+    "consecutive_stop_count": 2,
+    "consecutive_resume_count": 3,
+    "cooldown_seconds": 120,
+    "max_cooldown_seconds": 900,
+    "flap_window_seconds": 300,
+    "max_online_players": null,
+    "pause_when_players_online": false,
+    "cpu_scope": "max",
+    "memory_scope": "max",
+    "log_level": "INFO"
+  }
+}

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+script_path=$(realpath -- "${BASH_SOURCE[0]}")
+project_dir=$(dirname -- "$(dirname -- "$script_path")")
+export PYTHONPATH="$project_dir${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 -m chunky_guard.cli "$@"

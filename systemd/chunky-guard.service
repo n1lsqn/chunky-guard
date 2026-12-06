@@ -1,5 +1,5 @@
 [Unit]
-Description=Geko Minecraft Chunky Load-Aware Guard
+Description=Chunky Guard
 After=docker.service network-online.target
 Wants=network-online.target
 
@@ -11,4 +11,4 @@ ExecStart=/usr/bin/python3 -m chunky_guard.cli -c /opt/chunky-guard/config.json 
 TimeoutStartSec=25
 StandardOutput=journal
 StandardError=journal
-SyslogIdentifier=geko-chunky-guard
+SyslogIdentifier=chunky-guard
